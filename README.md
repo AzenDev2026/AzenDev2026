@@ -5,7 +5,7 @@ Developer and founder of **白企 Whitent**, maintainer of the **Azen** project.
 (a screenshot of NVazen 2.0lts.1H2609)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Website](https://img.shields.io/badge/Website-azen.dev-brightgreen)](https://azen.dev)
+[![Website](https://img.shields.io/badge/Website-azen.dev-darkblue)](https://azen.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-AzenDev2026-black)](https://github.com/AzenDev2026/Azen_dev)
 
 ---
