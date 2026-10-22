@@ -1,8 +1,8 @@
 # Ziting Liang
 
 Developer and founder of **白企 Whitent**, maintainer of the **Azen** project.
-<img width="2560" height="1600" alt="Screenshot_20260927_121833" src="https://github.com/user-attachments/assets/4147a4c2-79b2-4ddd-b645-db6041a54e96" />
-(a screenshot of NVazen 2.0lts.1H2609)
+<img width="2560" height="1600" alt="Screenshot_20261022_201545" src="https://github.com/user-attachments/assets/9826a0c9-a073-4b61-a34b-945248c2dd59" />
+(a screenshot of NVazen Linux)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Website](https://img.shields.io/badge/Website-azen.dev-darkblue)](https://azen.dev)
