@@ -16,7 +16,7 @@ Developer and founder of **白企 Whitent**, maintainer of the **Azen** project.
 performance, and privacy. It is the successor to the original Azen, and the
 operating system product line of the Azen project.
 
-Latest release: **NVazen 2.0lts.1H2609**
+Latest release: **NVazen Linux**
 
 Key features:
 
