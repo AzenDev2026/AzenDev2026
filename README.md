@@ -13,7 +13,7 @@ Plasma widgets, all from scratch.
 
 ---
 
-## 🐧 NVazen Linux
+## NVazen Linux
 
 A Linux distribution based on Arch Linux, focused on elegance, performance,
 and privacy.
@@ -27,7 +27,7 @@ Website: [azen.dev](https://azen.dev) · Installer: [AzenDev2026/system-install]
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description |
 |---------|-------------|
@@ -44,7 +44,7 @@ Main repository: [AzenDev2026/AzenDev](https://github.com/AzenDev2026/AzenDev)
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - **Languages**: Python, C++, C, Bash, QML
 - **GUI**: PyQt6 / Qt6, KDE Plasma widgets (plasmoids)
@@ -54,7 +54,7 @@ Main repository: [AzenDev2026/AzenDev](https://github.com/AzenDev2026/AzenDev)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AzenDev2026&show_icons=true&theme=dark&title_color=6a5cff&icon_color=6a5cff&hide_border=true" />
@@ -63,7 +63,7 @@ Main repository: [AzenDev2026/AzenDev](https://github.com/AzenDev2026/AzenDev)
 
 ---
 
-## 🔗 Links
+## Links
 
 - Website: [azen.dev](https://azen.dev)
 - Wiki: [nvazen-wiki](https://github.com/AzenDev2026/nvazen-wiki)
