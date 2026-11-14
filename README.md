@@ -8,7 +8,8 @@ Plasma widgets, all from scratch.
 [![Website](https://img.shields.io/badge/Website-azen.dev-darkblue)](https://azen.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-AzenDev2026-black)](https://github.com/AzenDev2026)
 
-<img width="2560" height="1600" alt="NVazen Linux" src="https://github.com/user-attachments/assets/9826a0c9-a073-4b61-a34b-945248c2dd59" />
+<img width="2560" height="1600" alt="Screenshot_20261112_213157" src="https://github.com/user-attachments/assets/1298d6f6-7999-4488-b161-e904480afbff" />
+
 
 ---
 
