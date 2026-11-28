@@ -5,12 +5,13 @@ complete Linux desktop stack: the NVazen Linux distribution, its installer and
 updater, KDE Plasma desktop components, and a suite of first-party
 applications.
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Website](https://img.shields.io/badge/Website-azen.dev-darkblue)](https://azen.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-AzenDev2026-black)](https://github.com/AzenDev2026)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ISO%20download-yellow)](https://huggingface.co/datasets/kotlinazen/nvazen-iso)
 
-<img width="2560" height="1600" alt="NVazen Linux desktop" src="https://github.com/user-attachments/assets/1298d6f6-7999-4488-b161-e904480afbff" />
+<img width="2560" height="1600" alt="Screenshot_20261128_212040" src="https://github.com/user-attachments/assets/652e6ae5-20ef-43ef-9425-de36c5721378" />  
+
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)  
+[![Website](https://img.shields.io/badge/Website-azen.dev-darkblue)](https://azen.dev)  
+[![GitHub](https://img.shields.io/badge/GitHub-AzenDev2026-black)](https://github.com/AzenDev2026)  
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ISO%20download-yellow)](https://huggingface.co/datasets/kotlinazen/nvazen-iso)  
 
 ---
 
