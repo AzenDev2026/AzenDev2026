@@ -21,7 +21,7 @@ Azen is developed under **Whitent (白企)** and organized into two product line
 
 | Product line | Description |
 | --- | --- |
-| **NVazen Linux** | A rolling-release Linux distribution based on Arch Linux, with a Windows 11-inspired KDE Plasma desktop. |
+| **NVazen Linux** | An Arch-based Linux distribution (rolling and LTSC editions) with a Windows 11-inspired KDE Plasma desktop. |
 | **AzenDynamic** | The software ecosystem that powers and extends NVazen: App Nap technology, terminal, settings shell, system tools and related applications. |
 
 Main repository: [AzenDev](https://github.com/AzenDev2026/AzenDev) ·
