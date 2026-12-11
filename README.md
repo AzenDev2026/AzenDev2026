@@ -31,17 +31,22 @@ AzenDynamic archive: [AzenDev/AzenDynamic](https://github.com/AzenDev2026/AzenDe
 
 ## NVazen Linux
 
-Current release: **2026.11.27 (Rolling Release)** — offline installer edition.
+Current release: **NVazen Linux LTSC 1 — 2026.12.12** (online installer edition).
 
-- Arch Linux base with **KDE Plasma 6.8.2** and **Linux kernel 7.3.4**
+- Arch Linux base with **KDE Plasma 6.8** and the **Linux LTS kernel**
+- **Complete KDE base desktop** out of the box — Dolphin, Konsole, Kate, Ark,
+  Gwenview, Okular, kcalc, kio-extras and Firefox — plus the Azen app suite
+- **Plasma Login** as the login manager (SDDM is no longer used)
 - **NAAP** (New Architecture App Nap) engine for background power savings
 - Privacy-first: no telemetry and no data collection
+- First boot already has **desktop shortcuts, taskbar pins and start-menu
+  favorites**, filtered to the apps that are actually installed
 - Customized Plasma layout, themes, plasmoids and first-party applications
-- UEFI-only installer that deploys the complete system from the ISO, with no
-  network connection required
+- UEFI-only installer; LTSC installs online (~2.4 GB ISO, ~5 GB installed).
+  The rolling **2026.11.27** offline edition is still available
 
 Links: [Website](https://azen.dev) ·
-[Downloads](https://azen.dev/downloads.html) ·
+[Downloads](https://azen.dev/downloads) ·
 [ISO on Hugging Face](https://huggingface.co/datasets/kotlinazen/nvazen-iso) ·
 [Wiki](https://github.com/AzenDev2026/nvazen-wiki)
 
@@ -53,8 +58,8 @@ Links: [Website](https://azen.dev) ·
 
 | Product | Description | Repository |
 | --- | --- | --- |
-| **NVazen Linux** | Arch-based rolling-release desktop distribution with a Windows 11-inspired experience | [AzenDev](https://github.com/AzenDev2026/AzenDev) |
-| **NVazen Installer** | UEFI installer with a Bash core and a PyQt6 OOBE-style wizard; deploys the bundled payload fully offline | [nvazen-install_script](https://github.com/AzenDev2026/nvazen-install_script) |
+| **NVazen Linux** | Arch-based desktop distribution (rolling + LTSC long-term servicing editions) with a Windows 11-inspired experience | [AzenDev](https://github.com/AzenDev2026/AzenDev) |
+| **NVazen Installer** | UEFI installer with a Bash core and a PyQt6 OOBE-style wizard. Rolling edition deploys the bundled payload offline; the LTSC edition installs a full KDE base desktop online | [nvazen-install_script](https://github.com/AzenDev2026/nvazen-install_script) |
 | **NVazen Update** | System updater (CLI and GUI) that installs update packages distributed through GitHub Releases | [nvazen-update](https://github.com/AzenDev2026/nvazen-update) |
 | **NVazen Settings** | Windows 11-style settings center for NVazen Linux (QML + C++) | [NVazenSettings](https://github.com/AzenDev2026/NVazenSettings) |
 
@@ -122,7 +127,7 @@ Links: [Website](https://azen.dev) ·
 
 - Whitent (白企): [github.com/Whitent2026](https://github.com/Whitent2026)
 - Website: [azen.dev](https://azen.dev)
-- Downloads: [azen.dev/downloads.html](https://azen.dev/downloads.html)
+- Downloads: [azen.dev/downloads](https://azen.dev/downloads)
 - ISO on Hugging Face: [kotlinazen/nvazen-iso](https://huggingface.co/datasets/kotlinazen/nvazen-iso)
 - Wiki: [nvazen-wiki](https://github.com/AzenDev2026/nvazen-wiki)
 - Email: zitingliang18@gmail.com
