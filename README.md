@@ -2,8 +2,8 @@
 
 Founder of **Whitent (白企)** and the **Azen** project. I design and build a
 complete Linux desktop stack: the NVazen Linux distribution, its installer and
-updater, KDE Plasma desktop components, and a suite of first-party
-applications.
+updater, the **NVDE** desktop environment, KDE Plasma components, and a suite
+of first-party applications.
 
 
 <img width="2560" height="1600" alt="Screenshot_20261128_212040" src="https://github.com/user-attachments/assets/652e6ae5-20ef-43ef-9425-de36c5721378" />  
@@ -17,11 +17,12 @@ applications.
 
 ## The Azen Project
 
-Azen is developed under **Whitent (白企)** and organized into two product lines.
+Azen is developed under **Whitent (白企)** and organized into three product lines.
 
 | Product line | Description |
 | --- | --- |
 | **NVazen Linux** | An Arch-based Linux distribution (rolling and LTSC editions) with a Windows 11-inspired KDE Plasma desktop. |
+| **NVDE** | A Wayland-only, Windows 11-style desktop environment built on KWin and Quickshell, with its own Task Panel, desktop layer, side panel and lock screen. |
 | **AzenDynamic** | The software ecosystem that powers and extends NVazen: App Nap technology, terminal, settings shell, system tools and related applications. |
 
 Main repository: [AzenDev](https://github.com/AzenDev2026/AzenDev) ·
@@ -29,9 +30,28 @@ AzenDynamic archive: [AzenDev/AzenDynamic](https://github.com/AzenDev2026/AzenDe
 
 ---
 
+## NVDE 0.5.0
+
+**NVDE** is a Wayland-only desktop environment that runs KWin directly and draws
+its own QML shell with Quickshell. Version 0.5.0 adds a desktop layer with icons
+and right-click file actions, a resizable Task Menu, a Phone/System side panel
+powered by KDE Connect and live system info, and fixes icon and colour theme
+inheritance for real logins.
+
+[Source](https://github.com/AzenDev2026/NVDE) ·
+[Website](https://azen.dev/nvde.html) ·
+[0.5.0 release](https://github.com/AzenDev2026/NVDE/releases/tag/v0.5.0)
+
+---
+
 ## NVazen Linux
 
-Current release: **NVazen Linux LTSC 1 — 2026.12.12** (online installer edition).
+Current releases: **nvkzen 1 — 2026.12.22** (terminal live installer, 1.3 GB)
+and **NVazen Linux LTSC 1 — 2026.12.12** (online installer edition).
+
+The highlights below describe the LTSC 1 edition. nvkzen 1 is the lighter
+terminal installer: Linux + Btrfs, a numbered Wi-Fi picker, and a full KDE
+desktop after installation.
 
 - Arch Linux base with **KDE Plasma 6.8** and the **Linux LTS kernel**
 - **Complete KDE base desktop** out of the box — Dolphin, Konsole, Kate, Ark,
@@ -68,6 +88,7 @@ Links: [Website](https://azen.dev) ·
 | Component | Description | Repository |
 | --- | --- | --- |
 | **NAAP** | App Nap engine that freezes inactive applications through cgroup v2, with crash recovery and safety filtering | [NAAP](https://github.com/AzenDev2026/NAAP) |
+| **NVDE** | Wayland-only desktop environment built on KWin and Quickshell: desktop layer, resizable Task Menu, Phone/System side panel, Task View, snap layouts and NVDE lock screen | [NVDE](https://github.com/AzenDev2026/NVDE) |
 | **NVazenMenu** | Windows 11-style start menu for KDE Plasma, based on Fenestra Menu 11 | [NVazenMenu](https://github.com/AzenDev2026/NVazenMenu) |
 | **Azen Search** | Windows 11-style search widget for the KDE Plasma panel (Plasma 6 plasmoid) | [azen-search](https://github.com/AzenDev2026/azen-search) |
 | **Azen Notch** | iPhone Dynamic Island-style notch for the KDE Plasma top panel | [azen-notch](https://github.com/AzenDev2026/azen-notch) |
@@ -127,6 +148,7 @@ Links: [Website](https://azen.dev) ·
 
 - Whitent (白企): [github.com/Whitent2026](https://github.com/Whitent2026)
 - Website: [azen.dev](https://azen.dev)
+- NVDE: [azen.dev/nvde.html](https://azen.dev/nvde.html)
 - Downloads: [azen.dev/downloads](https://azen.dev/downloads)
 - ISO on Hugging Face: [kotlinazen/nvazen-iso](https://huggingface.co/datasets/kotlinazen/nvazen-iso)
 - Wiki: [nvazen-wiki](https://github.com/AzenDev2026/nvazen-wiki)
