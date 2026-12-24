@@ -42,6 +42,9 @@ inheritance for real logins.
 [Website](https://azen.dev/nvde.html) ·
 [0.5.0 release](https://github.com/AzenDev2026/NVDE/releases/tag/v0.5.0)
 
+<img src="https://raw.githubusercontent.com/AzenDev2026/NVDE/main/docs/screenshots/01-desktop.png" alt="NVDE 0.5.0 desktop" width="760" />
+
+
 ---
 
 ## NVazen Linux
